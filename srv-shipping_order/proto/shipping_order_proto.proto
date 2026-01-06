@@ -1,0 +1,21 @@
+syntax = "proto3";
+package shipping_order_proto;
+option go_package = "./shipping_order_proto";
+
+service shipping_order_proto {
+  rpc ShippingOrderCreate(ShippingOrderCreateReq) returns (ShippingOrderCreateResp);
+}
+
+message ShippingOrderCreateReq {
+  string orderUid = 1;
+  int32 createUserId = 2;
+  int32 sendUserId = 3;
+  string startingAddress = 4;
+  string endAddress = 5;
+}
+
+message ShippingOrderCreateResp {
+  int32 shippingOrderId = 1;
+}
+
+//protoc shipping_order_proto.proto --go_out=. --go-grpc_out=.

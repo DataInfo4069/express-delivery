@@ -1,0 +1,20 @@
+syntax = "proto3";
+package user_proto;
+option go_package = "./user_proto";
+
+service user_proto {
+  rpc UserCreate(UserCreateReq) returns (UserCreateResp);
+}
+
+message UserCreateReq {
+  string mobile = 1;
+  string password = 2;
+  string name = 3;
+  string address = 4;
+}
+
+message UserCreateResp {
+  int32 userId = 1;
+}
+
+//protoc user_proto.proto --go_out=. --go-grpc_out=.
