@@ -1,0 +1,39 @@
+syntax = "proto3";
+package promotion_proto;
+option go_package = "./promotion_proto";
+
+service promotion_proto {
+  rpc PromotionCreate(PromotionCreateReq) returns (PromotionCreateResp);
+  rpc PromotionListPage(PromotionListPageReq) returns (PromotionListPageResp);
+}
+
+message PromotionListPageReq {
+  int32 page = 1;
+  int32 pageSize = 2;
+}
+
+message PromotionListPageResp {
+repeated  PromotionListPage list = 1;
+}
+
+message PromotionListPage {
+  string title = 1;
+  int32 promotionType = 2;
+  int32 sendType = 3;
+  string startTime = 4;
+  string endTime = 5;
+}
+
+message PromotionCreateReq {
+  string title = 1;
+  int32 promotionType = 2;
+  int32 sendType = 3;
+  string startTime = 4;
+  string endTime = 5;
+}
+
+message PromotionCreateResp {
+  int32 promotionId = 1;
+}
+
+//protoc promotion_proto.proto --go_out=. --go-grpc_out=.

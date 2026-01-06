@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GoORMHelperCache">
+    <option name="schemaMapping">
+      <map>
+        <entry key="AppCfg">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-user/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Coupon">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-coupon/handler/model/coupon.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Mysql">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-user/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Promotion">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-promotion/handler/model/promotion.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PromotionCreateForm">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/api-waterway/handler/request/promotion.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PromotionList">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-promotion/handler/response/promotion.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="PromotionListPageForm">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/api-waterway/handler/request/promotion.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="RabbitMQ">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-promotion/pkg/rabbitmq/rabbitmq.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Redis">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-user/config/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Server">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-coupon/handler/service/coupon.go" />
+              <option value="file://$PROJECT_DIR$/srv-promotion/handler/service/promotion.go" />
+              <option value="file://$PROJECT_DIR$/srv-shipping_order/handler/service/shipping_order.go" />
+              <option value="file://$PROJECT_DIR$/srv-user/handler/service/user.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="ShippingOrder">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-shipping_order/handler/model/shipping_order.go" />
+              <option value="file://$PROJECT_DIR$/srv-shipping_order/handler/modrl/shipping_order.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="User">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/srv-user/handler/model/user.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserCreateForm">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/api-waterway/handler/request/user.go" />
+              <option value="file://$PROJECT_DIR$/api-waterway/handler/response/user.go" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="scannedPathMapping">
+      <map>
+        <entry key="file://$PROJECT_DIR$/api-waterway/global/gRPC.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676540617" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/global/global.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676540573" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/global/init.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676540432" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/request/coupon.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767672508575" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/request/promotion.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767670488368" />
+              <option name="schema">
+                <list>
+                  <option value="PromotionCreateForm" />
+                  <option value="PromotionListPageForm" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/request/shipping_order.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676585300" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/request/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767668191338" />
+              <option name="schema">
+                <list>
+                  <option value="UserCreateForm" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/response/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767667997071" />
+              <option name="schema">
+                <list>
+                  <option value="UserCreateForm" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/service/coupon.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767672646454" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/service/promotion.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767670789838" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/service/shipping_order.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676589951" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/handler/service/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767668191460" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767668301087" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api-waterway/router/router.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767672646173" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-coupon/global/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767671846900" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-coupon/global/global.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767671945599" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-coupon/handler/model/coupon.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767672901213" />
+              <option name="schema">
+                <list>
+                  <option value="Coupon" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-coupon/handler/service/coupon.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767672646414" />
+              <option name="schema">
+                <list>
+                  <option value="Server" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-coupon/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767672481054" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/global/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767668694421" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/global/global.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767668694441" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/handler/model.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767668663905" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/handler/model/promotion.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767670832499" />
+              <option name="schema">
+                <list>
+                  <option value="Promotion" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/handler/response/promotion.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767669337934" />
+              <option name="schema">
+                <list>
+                  <option value="PromotionList" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/handler/service/promotion.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767673188236" />
+              <option name="schema">
+                <list>
+                  <option value="Server" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767672324695" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-promotion/pkg/rabbitmq/rabbitmq.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767673360518" />
+              <option name="schema">
+                <list>
+                  <option value="RabbitMQ" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-shipping_order/global/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767673700211" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-shipping_order/global/global.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767673735698" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-shipping_order/handler/model/shipping_order.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676335647" />
+              <option name="schema">
+                <list>
+                  <option value="ShippingOrder" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-shipping_order/handler/modrl/shipping_order.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676182595" />
+              <option name="schema">
+                <list>
+                  <option value="ShippingOrder" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-shipping_order/handler/service/shipping_order.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676714320" />
+              <option name="schema">
+                <list>
+                  <option value="Server" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-shipping_order/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767676377046" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-shipping_order/proto/shipping_order_proto.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767675789860" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/config/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767666416190" />
+              <option name="schema">
+                <list>
+                  <option value="AppCfg" />
+                  <option value="Mysql" />
+                  <option value="Redis" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/global/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767666123941" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/global/global.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767666416431" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/global/init.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767666416516" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/global/mysql.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767666728238" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/global/redis.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767666493062" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/handler/model/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767667798888" />
+              <option name="schema">
+                <list>
+                  <option value="User" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/handler/service/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767667806588" />
+              <option name="schema">
+                <list>
+                  <option value="Server" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767667270917" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/srv-user/pkg/md5/md5.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1767665585869" />
+            </ScannedPath>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="tableStructMapping">
+      <map>
+        <entry key="app_cfg" value="AppCfg" />
+        <entry key="coupon" value="Coupon" />
+        <entry key="mysql" value="Mysql" />
+        <entry key="promotion" value="Promotion" />
+        <entry key="promotion_create_form" value="PromotionCreateForm" />
+        <entry key="promotion_list" value="PromotionList" />
+        <entry key="promotion_list_page_form" value="PromotionListPageForm" />
+        <entry key="rabbit_mq" value="RabbitMQ" />
+        <entry key="redis" value="Redis" />
+        <entry key="server" value="Server" />
+        <entry key="shipping_order" value="ShippingOrder" />
+        <entry key="user" value="User" />
+        <entry key="user_create_form" value="UserCreateForm" />
+      </map>
+    </option>
+    <option name="lastTimeChecked" value="1767664557430" />
+  </component>
+</project>

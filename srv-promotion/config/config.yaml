@@ -1,0 +1,11 @@
+mysql:
+  host: "124.220.135.42"
+  pose: 3306
+  user: "root"
+  password: "c258f478e9ad1784478c25a556e45e6a"
+  dbname: "express-delivery"
+
+redis:
+  addr: "124.220.135.42:6379"
+  password: "c258f478e9ad1784478c25a556e45e6a"
+  db: 4

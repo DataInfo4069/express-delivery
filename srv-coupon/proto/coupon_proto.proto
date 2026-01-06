@@ -1,0 +1,19 @@
+syntax = "proto3";
+package coupon_proto;
+option go_package = "./coupon_proto";
+
+service coupon_proto {
+  rpc CouponCreate(CouponCreateReq) returns (CouponCreateResp);
+}
+
+message CouponCreateReq {
+  string title = 1;
+  string info = 2;
+  int32 coupon_type = 3;
+}
+
+message CouponCreateResp {
+  int32 couponId = 1;
+}
+
+//protoc coupon_proto.proto --go_out=. --go-grpc_out=.
